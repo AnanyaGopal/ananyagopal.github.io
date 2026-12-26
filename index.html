@@ -8,6 +8,7 @@
 <meta property="og:title" content="Ananya Gopal">
 <meta property="og:description" content="Senior Software Engineer, Cisco Systems. Ph.D. candidate, Santa Clara University.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://ananyagopal.github.io/profile.jpg">
 <meta property="og:url" content="https://ananyagopal.github.io/">
 <link rel="canonical" href="https://ananyagopal.github.io/">
 <style>
@@ -63,6 +64,11 @@
   main { max-width: 780px; margin: 0 auto; padding: 0 1.25rem 4rem; }
 
   .intro { padding: 3.5rem 0 1rem; }
+  .intro-top { display: flex; align-items: center; gap: 1.75rem; }
+  .photo {
+    flex: none; width: 160px; height: 160px; border-radius: 50%;
+    object-fit: cover; border: 1px solid var(--rule);
+  }
   h1 {
     margin: 0; font-size: 2.4rem; line-height: 1.15;
     letter-spacing: -0.02em; color: var(--accent);
@@ -114,6 +120,8 @@
   @media (max-width: 560px) {
     h1 { font-size: 2rem; }
     .intro { padding-top: 2.5rem; }
+    .intro-top { flex-direction: column; align-items: flex-start; gap: 1.1rem; }
+    .photo { width: 120px; height: 120px; }
     .item-head { flex-direction: column; gap: 0; }
   }
   @media print {
@@ -138,6 +146,9 @@
 <main>
 
   <header class="intro">
+    <div class="intro-top">
+    <img class="photo" src="profile.jpg" alt="Portrait of Ananya Gopal" width="160" height="160">
+    <div>
     <h1>Ananya Gopal</h1>
     <p class="role">Senior Software Engineer, Cisco Systems &nbsp;·&nbsp; Ph.D. candidate, Santa Clara University</p>
     <ul class="contact">
@@ -148,6 +159,8 @@
       <li><a href="https://dblp.org/pid/298/4310.html">DBLP</a></li>
       <li><a href="https://datatracker.ietf.org/person/agopal%40cisco.com">IETF Datatracker</a></li>
     </ul>
+    </div>
+    </div>
 
     <div class="about">
       <p>
