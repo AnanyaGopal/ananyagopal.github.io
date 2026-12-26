@@ -129,7 +129,6 @@
     <li><a href="#publications">Publications</a></li>
     <li><a href="#standards">Standards</a></li>
     <li><a href="#experience">Experience</a></li>
-    <li><a href="#engineering">Engineering</a></li>
     <li><a href="#open-source">Open source</a></li>
     <li><a href="#service">Service</a></li>
     <li><a href="#education">Education</a></li>
@@ -276,137 +275,6 @@
     </article>
   </section>
 
-  <section id="engineering">
-    <h2>Selected engineering contributions</h2>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>PFM with Multisite (PFM-SD / MSDP) — feature owner</h3>
-        <span class="date">2025–2026</span>
-      </div>
-      <p>
-        Feature owner for PIM Flooding Mechanism and Source Discovery (PFM-SD) multisite support with Multicast
-        Source Discovery Protocol (MSDP) integration on Cisco NX-OS. The feature enables source discovery and
-        interoperability between PFM-enabled domains and PIM-ASM domains through MSDP. Cisco introduced the feature
-        in NX-OS 10.6(3)F, released April 27, 2026.
-      </p>
-      <p class="links">
-        <a href="https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/106x/ip-fabric-for-media/release-notes/cisco-nexus-9000-nxos-for-ipfm-release-notes-1063F.html">NX-OS 10.6(3)F release notes</a>
-        <a href="https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/106x/configuration/multicast/cisco-nexus-9000-series-nx-os-multicast-routing-configuration-guide-106x/m-configuring-msdp.html">MSDP and PFM-SD multisite configuration guide</a>
-        <a href="https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/106x/ip-fabric-for-media/cisco-nexus-9000-series-nx-os-ip-fabric-for-media-solution-guide-release-106x/m-configuring-ip-fabric-for-media.html">IP Fabric for Media solution guide</a>
-      </p>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>PIM Null-Register Packing — RFC 9465 and NX-OS implementation</h3>
-        <span class="date">2020–2024</span>
-      </div>
-      <p>
-        Resumed work on an expired IETF PIM working-group draft in 2020 and submitted revisions through 2023.
-        Addressed working-group, Area Director, and Internet Engineering Steering Group (IESG) reviews. The draft
-        became RFC 9465 (Proposed Standard) in September 2023. Subsequently owned the NX-OS feature: software
-        specification, code, configuration, unit and regression automation, and release validation. Cisco
-        introduced the feature in NX-OS 10.5(1)F.
-      </p>
-      <p class="links">
-        <a href="https://www.rfc-editor.org/rfc/rfc9465.html">RFC 9465</a>
-        <a href="https://mailarchive.ietf.org/arch/msg/pim/433locRddcJ0IxVWP6pwp2MR4lY/">Area Director review response</a>
-        <a href="https://www.iana.org/assignments/pim-parameters/">IANA PIM registry</a>
-        <a href="https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/105x/configuration/multicast/cisco-nexus-9000-series-nx-os-multicast-routing-configuration-guide-105x/m-configuring-pim-and-pimm6.html">NX-OS 10.5(1)F configuration guide</a>
-      </p>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>Multicast configuration staging and ACI IPv6 multicast</h3>
-        <span class="date">2026</span>
-      </div>
-      <p>
-        Delivered multicast candidate-configuration and rollback support across protocol components. Implemented
-        Multicast Listener Discovery (MLD) support in the ACI underlay. Integrated large-scale multicast regression
-        testing into scheduled virtual-topology runs.
-      </p>
-      <p class="links">
-        <a href="https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/106x/config-guides/sys-mgmt/cisco-nexus-9000-series-nx-os-system-management-configuration-guide-release-106x/m-candidate-config-integrity-check.pdf">NX-OS candidate configuration guide</a>
-      </p>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>Configurable Multicast Stripe Winner Policy, Cisco ACI</h3>
-        <span class="date">2021–2023</span>
-      </div>
-      <p>
-        One of two engineers responsible for the ACI multi-pod stripe-winner policy, introduced in Application
-        Policy Infrastructure Controller (APIC) 6.0(2). The feature permits pod-specific border-leaf election for
-        configured source/group ranges.
-      </p>
-      <p class="links">
-        <a href="https://www.cisco.com/c/en/us/td/docs/dcn/aci/apic/6x/l3-configuration/cisco-apic-layer-3-networking-configuration-guide-60x/new-and-changed-layer3-config-60x.html">APIC 6.0(2) feature record</a>
-        <a href="https://www.cisco.com/c/en/us/td/docs/dcn/aci/apic/6x/l3-configuration/cisco-apic-layer-3-networking-configuration-guide-62x/g_ip_multicast/about-config-stripe-winner-policy.html">Stripe Winner configuration guide</a>
-      </p>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>Multicast Service Reflection programmability</h3>
-        <span class="date">2022–2023</span>
-      </div>
-      <p>
-        Designed and implemented model-driven configuration for multicast Service Reflection in NX-OS, including
-        DME/NX-API REST support for service interfaces, translation modes, and multicast mapping rules.
-      </p>
-      <p class="links">
-        <a href="https://developer.cisco.com/docs/cisco-nexus-3000-and-9000-series-nx-api-rest-sdk-user-guide-and-api-reference-release-103x/configuring-multicast-service-reflection/">Service Reflection REST API</a>
-      </p>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>PFM-SD platform implementation</h3>
-        <span class="date">2022</span>
-      </div>
-      <p>
-        Ported PFM-SD from IOS-XR to NX-OS, adapting the protocol implementation to different internal software
-        and component interfaces.
-      </p>
-      <p class="links">
-        <a href="https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/103x/configuration/multicast/cisco-nexus-9000-series-nx-os-multicast-routing-configuration-guide-release-103x/m-new-and-changed-information.html">NX-OS 10.3(2)F feature record</a>
-      </p>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>MVPN model-driven configuration on Nexus 9000</h3>
-        <span class="date">2019–2020</span>
-      </div>
-      <p>
-        Adapted Multicast Virtual Private Network (MVPN) DME/NX-API REST programmability from Nexus 3000 to the
-        Nexus 9000 software architecture.
-      </p>
-      <p class="links">
-        <a href="https://developer.cisco.com/docs/cisco-nexus-3000-and-9000-series-nx-api-rest-sdk-user-guide-and-api-reference-release-103x/enabling-and-disabling-ngmvpn/">ngMVPN REST API</a>
-      </p>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>Multicast DME and NX-API REST programmability</h3>
-        <span class="date">2018–2021</span>
-      </div>
-      <p>
-        Designed and implemented multicast managed-object models, REST endpoints, bulk-configuration support, and
-        integration with protocol backends for IPv4/IPv6 PIM, IGMP/MLD, and MSDP.
-      </p>
-      <p class="links">
-        <a href="https://developer.cisco.com/docs/nx-os-n3k-n9k-api-ref-7-x/configuring-pim-sparse-mode-parameters/">PIM REST configuration</a>
-        <a href="https://developer.cisco.com/docs/cisco-nexus-3000-and-9000-series-nx-api-rest-sdk-user-guide-and-api-reference-release-103x/configuring-igmp-global-parameters/">IGMP/MLD managed objects</a>
-        <a href="https://developer.cisco.com/docs/nx-os-n3k-n9k-api-ref-7-x/configuring-msdp/">MSDP REST configuration</a>
-      </p>
-    </article>
-  </section>
-
   <section id="open-source">
     <h2>Open-source contributions</h2>
 
@@ -450,26 +318,11 @@
 
     <article class="item">
       <div class="item-head">
-        <h3>Manuscript reviewer — IEEE and ACM conferences</h3>
-        <span class="date">2026</span>
-      </div>
-      <ul class="plain">
-        <li><a href="https://www.comsoc.org/conferences-events/ieee-consumer-communications-and-networking-conference-2027">IEEE Consumer Communications and Networking Conference (CCNC)</a> — 2 reviews</li>
-        <li><a href="https://2027.ieee-iscas.org/">IEEE International Symposium on Circuits and Systems (ISCAS)</a> — 4 reviews</li>
-        <li><a href="https://www2027.thewebconf.org/">ACM The Web Conference</a> — 4 reviews</li>
-        <li><a href="https://eigtrust.acm.org/trust2027/">ACM TRUST</a> — 1 review</li>
-        <li><a href="https://chi2027.acm.org/">ACM CHI</a> — 2 evaluations</li>
-      </ul>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
         <h3>Awards judge</h3>
         <span class="date">2026</span>
       </div>
       <ul class="plain">
         <li>2027 BIG Innovation Awards, Business Intelligence Group — <a href="https://judges.bintelligence.com/ananya-gopal">judge profile</a></li>
-        <li><a href="https://edisonawards.com/become-a-judge/">Edison Awards</a></li>
         <li><a href="https://ml-build-challenge-4.devpost.com/">ML Empowerment Build Challenge 4.0</a></li>
       </ul>
     </article>
@@ -500,13 +353,6 @@
       <div class="item-head">
         <h3>M.S., Electrical Engineering — University of North Carolina at Charlotte</h3>
         <span class="date">2016–2018</span>
-      </div>
-    </article>
-
-    <article class="item">
-      <div class="item-head">
-        <h3>Bachelor’s degree, Electronics and Communication Engineering — The NorthCap University, Gurugram, India</h3>
-        <span class="date">2012–2016</span>
       </div>
     </article>
   </section>
